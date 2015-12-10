@@ -28,4 +28,5 @@ if (!UndoManager.getInstance().hasOpenUndoableAction())
 <<Undoable Model Changing Methods Go Here>>
 UndoManager.getInstance().endUndoableAction();
 ```
-1. That's it! Debug it like mad and then party like it's 1999.
+
+That's it! Debug it like mad and then party like it's 1999.
