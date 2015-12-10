@@ -1,6 +1,6 @@
 > Reactor online, sensors online, weapons online, all systems nominal. 
 >
-> -- MechWarrior 3 [Shadowcat Power Up Sequence](https://www.youtube.com/watch?v=AUZRwwpJRN4)
+> -- MechWarrior 3 ![Shadowcat Power Up Sequence](https://www.youtube.com/watch?v=AUZRwwpJRN4)
 
 ![](derp)
 System sketch circa May 2012.
