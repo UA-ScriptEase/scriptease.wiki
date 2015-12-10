@@ -1,0 +1,5 @@
+The Story System is one of SEII's way of representing story progression in a organized way. It is the highest level of StoryComponents. It comprises of Story Nodes, which are subcategorized into Story Points and Story Groups. See the model section.
+
+The Story System is represented graphically by the nodes in the most upper section of the UI. All stories begin with a start story point that can not have any components dragged within it (concurrency problems).  Further story points can then be added as successors.  The graph toolbar to the left allows the addition, deletion, linking, and grouping of Story Nodes.
+
+Successor story points are activated with the effect "Succeed <Story Point>"  on the current Story Point or with the effect "Continue at <Story Point>".  Succeeding the current Story Point will activate all immediate successors.
