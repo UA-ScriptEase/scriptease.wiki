@@ -49,6 +49,16 @@ CodeBlocks have a types which represents the return type of the method call
 CodeBlocks may or may not have parameters (arguments)
 CodeBlocks may or may not have implicit parameters which will not appear in the header of the function
 
+###ActivityIt
+ActivityIts are ScriptIts that represent a container of components (Effects, Descriptions, Controls, other Activities). 
+
+They are unique from a StoryComponentContainer because their components can have attached KnowItBindingUninitialized's bound to their KnowIts.  These KnowItBindingUninitialized are tied to the parameters in the ActivityIt.  
+
+Right now they are being created in the library editor, but there probably should be a new builder in the future specifically for it and behaviours. 
+
+###CauseIt
+CauseIts are a extension of ScriptIts that have a subject and a slot.  They represent the Causes in ScriptEase II and often contain one of more ScriptIt children.
+
 ##AskIt
 The AskIt story component represents conditional statements to the story author.
 
@@ -56,6 +66,14 @@ Constructed with a boolean typed KnowIt that represents the if-condition
 Maintains 2 `StoryItemSequence` (generic containers) as children
 * If-Block - the `StoryComponent` list which should be run if the condition is true
 * Else-Block - the `StoryComponent` list which should be run if the condition is false
+
+###ControlIt
+ControlIts are special ScriptIts that have some code wrapped around them. For example, we have a "for loop" control it that does things x amount of times.
+
+The format for the ControlIt is defined in LanguageDictionary. We limit our ControlIts to type of Control in the APIDictionary. Right now, these are DELAY, QUESTION, and REPEAT. We also define these in the ControlIt class as an enum. The names of these are linked to formats in the LanguageDictionary with the same name.
+
+Right now, we are not using Question, since we have AskIts. However, AskIts should really be made in the APIDictionary just like ControlIts are.
+
 
 ##PickIt
 The `PickIt` component represents a choice between `StoryComponentContainer`s with a given probability each.  The selected `StoryComponentContainer` will then execute all children components.
