@@ -93,3 +93,27 @@ So, in the meantime, ScriptEase will only be expected to work on Java 1.6. Maybe
 
 If you happen to fix it, edit the ticket and let me know so I can give you a medal. -kschenk
 
+
+#Ant
+> What is this, a programming language for ANTs!?
+
+* Web Address: http://ant.apache.org
+
+Ant is an automatic build process scripting tool. Comes native to the linux machines, so no need to install there. The user manual is located at http://ant.apache.org/manual/index.html and the List of Tasks is quite handy.
+
+ScriptEase is built from an ANT file to do releases. There is a `build.xml` file located in the ScriptEase root directory and in each of the translators' root directories. Call ant -p in the same directory as the build file to get ANT to print out the documentation stored in the `build.xml`.
+
+##Building ScriptEase II
+Before we build any translators, we need to build ScriptEase II with ant. Navigate to the ScriptEase directory and type in the command `ant zip`
+
+This will install ScriptEase II. We usually don't have to zip it again unless we change one of the classes that the translators extend.
+
+##Installing Translators
+To install translators, we navigate to the translator directory (usually in scriptease2/translators_src/translatorname), and use the command `ant install -Ddebug.mode=true`
+
+The flag at the end lets us debug the translator with Eclipse. We need to reinstall the translator this way any time we make a change to it that we want to run.
+
+##ANT with Java 1.7
+I have not been able to figure out how to get Java 1.7 to work with ANT. We can compile fine in Eclipse, but ant will fail because the CS servers only have up to Java 1.6. So for now, just use Java 1.6u35 to program ScriptEase 2. Once the CS Department moves to 1.7 we can use it.
+
+There aren't any critical features we need in 1.7, and it actually introduces a bug (the dreaded TimSort. See Java Debugging). -kschenk
