@@ -58,6 +58,7 @@ GAME_DIRECTORY=C:/Program Files/Sherlock Holmes
 ```
 
 #API and Language Dictionaries
+See the specific pages for more. 
 
 #GameModule Implementation
 An implementation of the `GameModule` interface must be provided so that ScriptEase has access to all of the game data required to be able to generate scripts.
@@ -68,3 +69,8 @@ The GameModule implementation must:
 2. never contradict the interface as defined in GameModule's documentation. 
 
 Aside from those conditions, the Translator author is allowed to perform whatever actions they feel necessary to access game information and convert it to ScriptEase data as well as writing generated data back to the game (if possible). This could include reading and writing from files or connecting to a database.
+
+`GameConstant`: The `GameConstant` interface will need to be implemented in order to fully implement the `GameModule` interface. 
+
+#Optional Relevant Data
+Translators may include whatever they want in the package; after all, it's just a zip file.  A common addition, for example, is a translator icon (16x16 GIF or PNG), usually derived from the game's logo or icon. See the table under Translator Description File for commonly used keys, but you may also use any key you like.
