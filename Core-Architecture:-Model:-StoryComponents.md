@@ -29,3 +29,6 @@ We have two different classes of `CodeBlocks`: `CodeBlockSource` and `CodeBlockR
 `CodeBlockSource` is only present in the APIDictionary. We save a `CodeBlockReference` to the story file. When a person loads the story file, ScriptEase finds the `CodeBlockSource` that it belongs to by using the unique "ID". Make sure the IDs are unique if you are editing the APIDictionary by hand! 
 
 The reason we separate these is so that we do not save any code in the saved story file. All code stays in the APIDictionary. This way, we can update the `CodeBlockSource` with improved code in case something is wrong with it, and the user won't have to do anything.
+
+##Notes
+Notes are only structural. Adding a note should not impact the way a script is run. We can add a note format in the language dictionary to generate comments in code, but we should never generate anything else with them.
