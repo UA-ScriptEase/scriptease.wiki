@@ -3,6 +3,9 @@ An abstract class that provides the guidelines for adding a new model. Each mode
 
 All of the tabs on the right side of the screen are models, and they are usually related to a Library loaded on the left side.
 
+#StoryModel
+Story Models contain the `GameModule` instance that we are creating scripts for, and the start `StoryPoint` of the story. They also use a `LibraryModel` with the same translator to generate code, but this is not stored here; the Translator looks it up. The `StoryModel` is loaded from the .ses file when we create a Story.
+
 #Library Manager and Library Model
 `LibraryManager` was created to manage all of the Libraries of patterns stored in /patterns/*.sel files in ScriptEase. It is the backend used by the `LibaryPane` to display the `LibraryModel`.
 `LibraryModel`s are used to contain the actions, causes and effects which make up a Pattern Library for a desired game or genre.
