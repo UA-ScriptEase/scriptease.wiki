@@ -25,3 +25,6 @@ We've implemented several subclasses of TransferHandler to deal with the drag an
 #How to Write TransferHandlers
 1. Create a new class and make it extend `TransferHandler`.
 2. Override any of the linked methods to change the drag and drop behaviour: [method list](http://docs.oracle.com/javase/6/docs/api/javax/swing/TransferHandler.html#method_summary)
+
+#Special Considerations
+The Windows implementation of Swing drag and drop conflicts horribly with several `MouseMotionListener` methods. If you have a `TransferHandler` registered on a `JComponent`, and you try to add a `MouseMotionListener` (say because you want to draw a transparent ghost of the `JComponent` alongside the mouse pointer as it's dragged, or something else equally reasonable and sane), the `MouseMotionListener` methods will never fire because the event is consumed by the drag and drop implementation. Also, you can't modify the Swing drag and drop implementation because everything is private and references private classes, so we're stuck misusing the `mouseClicked` method to begin a drag and drop operation. Thanks, Swing!
