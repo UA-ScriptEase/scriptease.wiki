@@ -11,3 +11,13 @@ However, there are a few catches you should be aware of:
 Javadoc Link: http://download.oracle.com/javase/6/docs/api/javax/swing/TransferHandler.html
 
 Swing Drag and Drop Tutorial: http://download.oracle.com/javase/tutorial/uiswing/dnd/intro.html
+
+
+#Overview of TransferHandlers used in SE II
+We've implemented several subclasses of TransferHandler to deal with the drag and drop needs of our interface:
+ * `SETreeTransferHandler` deals with the dragging and dropping of rows into and out of the main tree.
+ * `BindingTransferHandler` deals with the dragging and dropping of bindings between binding slots within tree rows.
+ * `BindingTransferHandlerExportOnly` deals with beginning a drag operation from the Custom picker for pinball.
+ * `DefaultPickerTransferHandlerExportOnly` deals with beginning a drag operation from the default game object picker.
+ * `LibraryTransferHandler` deals with importing of tree rows into the Library pane (promoting them to patterns) and exporting them into Stories.
+ * `StartItTransferHandler` deals with dragging and dropping of Causes onto an Encounter.
