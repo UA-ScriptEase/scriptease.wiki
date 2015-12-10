@@ -108,5 +108,5 @@ In the case where you want to support additional Contexts, a few things must hap
 
 1. Create a subClass of Context, which overrides the desired request methods.
 2. Add this Context to ContextFactory so it can be created
-3. -[DEPRECATED]Create a unique Scope (Context) keyword in the apiDictionary.dtd && languageDictionary.dtd and match it to a if/else block in ScopeContext. This will allow for the changing (scoping) of context from the dictionaries.-
+3. ~~[DEPRECATED]Create a unique Scope (Context) keyword in the apiDictionary.dtd && languageDictionary.dtd and match it to a if/else block in ScopeContext. This will allow for the changing (scoping) of context from the dictionaries.~~
 4. Make sure to scope into this new context in your Dictionary Authoring before requesting the desired dataLabel.
