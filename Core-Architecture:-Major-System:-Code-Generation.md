@@ -110,3 +110,6 @@ In the case where you want to support additional Contexts, a few things must hap
 2. Add this Context to ContextFactory so it can be created
 3. ~~[DEPRECATED]Create a unique Scope (Context) keyword in the apiDictionary.dtd && languageDictionary.dtd and match it to a if/else block in ScopeContext. This will allow for the changing (scoping) of context from the dictionaries.~~
 4. Make sure to scope into this new context in your Dictionary Authoring before requesting the desired dataLabel.
+
+#Name Generation
+Code Generation generates names through the `CodeGenerationNamifier`. The Namifier legalizes the chracters of `displayName` of `StoryComponent`s and appends integers to the end until they are unique and do not collide with any reserved words in the Language Dictionary. It then stores these in maps so we can reuse the same name when referring to the same component. Extensions can be done to separate unique name generation between functions and variables, as they often can share the same name (which removes unnecessary unification and adds code beautification).
