@@ -84,3 +84,25 @@ if (choice >= 0 && choice < 50) { ... }
 By default there are two choices, each with 50 probability. The number is not a percent or measurement. A larger number simply means a choice has a greater chance of being selected relative to its counterparts. Choices can be added indefinitely. All subsequent choices can also be removed (except for the default two).
 
 
+##StoryNode
+At first it may seem weird to have StoryNodes here since they are represented in the graph and not in the bottom part with all of the Causes and Effects. However, that bottom pane is called the "StoryNode Pane" because everything inside it belongs inside of a StoryNode. In that respect, StoryNodes are the top level after the Story Model as a whole. 
+
+StoryNodes are represented by two subcategories: 
+StoryGroup: A group of StoryPoints and/or StoryGroups (Composite Design Pattern)
+StoryPoint: A point in the current story. 
+See more in their respective subpages.
+
+For information on the Story System, see that page. 
+
+###StoryPoint
+Story Points have Children, which are Causes, Effects, and other Story Components, but they also have Successors, which are other Story Points. The Story Model has one root story point, and all of the other story points have the root as their eventual ancestor.
+
+The Start Story Point is immutable because of concurrency problems.
+
+###StoryGroup
+Story Groups are a collection of Story Points and/or Story Groups as per the composite design pattern.  
+
+The greatest purpose they serve is to graphically organize the way in which the story is represented; reducing clutter.
+
+There is a specific definition into what StoryNodes are capable of becoming a group.  We follow the rule that there is at most one exit node and one entrant node.  This means that all parents of the group must be parents of the entrant node and only the entrant node. Similarly, all children of the group must be children of the exit node and only the exit node.
+
