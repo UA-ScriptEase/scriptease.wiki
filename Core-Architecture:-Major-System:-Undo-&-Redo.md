@@ -22,8 +22,10 @@ public pointcut undoFunctionName():
 ```
 1. Now we need some sort of functionality. Add an Advice in the same format as the others to the bottom of the Undo.aj Aspect. Fill in the appropriate undo and redo methods.
 1. At this point, if we did everything correctly, we should be able to undo changes to the model. But we need to tell the UndoManager to record the changes. We need to go the place where a model changing function is called and add the following code around it:
+```java
 if (!UndoManager.getInstance().hasOpenUndoableAction()) 
  UndoManager.getInstance().startUndoableAction("Text to display in the status bar");
 <<Undoable Model Changing Methods Go Here>>
 UndoManager.getInstance().endUndoableAction();
+```
 1. That's it! Debug it like mad and then party like it's 1999.
