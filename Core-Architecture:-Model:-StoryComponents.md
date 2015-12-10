@@ -48,6 +48,7 @@ ScriptIts are a generic representation of a function calls in a script. They can
 CodeBlocks have a types which represents the return type of the method call
 CodeBlocks may or may not have parameters (arguments)
 CodeBlocks may or may not have implicit parameters which will not appear in the header of the function
+
 ##AskIt
 The AskIt story component represents conditional statements to the story author.
 
