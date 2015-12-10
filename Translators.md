@@ -63,6 +63,7 @@ GAME_DIRECTORY=C:/Program Files/Sherlock Holmes
 An implementation of the `GameModule` interface must be provided so that ScriptEase has access to all of the game data required to be able to generate scripts.
 
 The GameModule implementation must:
+
 1. be loadable as a Java class that implements GameModule.class
 2. never contradict the interface as defined in GameModule's documentation. 
 
