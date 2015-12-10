@@ -1,7 +1,27 @@
 #Atomic
 Atomic Story Components are the simplest form of Story Component. They do not contain any children, and represent a simple piece of a function like a function call or variable.
 
-#CodeBlocks
+##KnowIt and KnowItBindings
+KnowIts can be thought of as variables in code. They represent a piece of data within a script and can be bound to a value (simple type) or object (complex type).
+KnowIts have the potential to be multiple Types, but they can only be bound to (or assigned the value of ) a single object which must share one of the KnowIt's types.
+Every KnowIt has a binding attached to it.
+
+###KnowIt Bindings
+Bindings are the resolved value of the KnowIt.
+Bindings have a Type, a Value, and a ScriptValue.
+
+|||
+|---|---|
+|KnowItBindingResource|	Binding for a  game Resource to which the KnowIt is bound|
+|KnowItBindingFunction	|Binding for a ScriptIt, for which the KnowIt is the return value. Mainly used in DescribeIts.|
+|KnowItBindingNull	|Empty binding. Throws an exception when the value is requested|
+|KnowItBindingReference|	Binding for another KnowIt. It's value and type resolves to that KnowIt's Binding's value. |  
+|KnowItBindingStoryPoint|	Binding for a StoryPoint. |
+|KnowItBindingStoryGroup | 	Binding for a StoryGroup. |
+|KnowItBindingAutomatic|	Automatic binding for a KnowIt.   Intended to be used as automatic bindings for causes without a subject (attached to the module in NWN/ active scene's ScriptEaseObject in Unity.|
+|KnowItBindingUninitialized|	Binding that references a KnowIt slot. Used in the library editor in ActivityIts to reference parameters with unknown bindings yet.|
+
+##CodeBlocks
 `Codeblock`s contain the actual code with attached format tags that is then used to add code to scripts. In addition to code, a `CodeBlock` can have *parameters*, *types*, *required include files*, *a subject and slot*, and *implicits*. Implicits are a set of `KnowIt`s that are known by the code block. For example, a Cause for "When door opens" may have the person who opened the door as an implicit. This implicit would be stored in the `CodeBlock`.
 
 We have two different classes of `CodeBlocks`: `CodeBlockSource` and `CodeBlockReference`.
