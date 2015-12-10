@@ -96,3 +96,9 @@ public class KnowItContext extends StoryComponentContext {
 ```
 
 For example, if Language Dictionary says to insert the type of a `DoIt`'s parameter, we create a `SimpleFragment` with the `dataLabel = type` in a `KnowItContext`. From the `SimpleFragment` we would ask for the type, which knows to ask the `KnowItContext` for the `KnowIt`'s `Binding`'s type.
+
+#Extension & "Unimplemented"
+Any request for a value which is undefined in the given Context returns an `"Unimplemented"` string letting the Language Dictionary author know what they requested is unsupported. However given the structure of the Code Generation system, it should be easy to add new implementations and supported features.
+
+#Adding support for new data accesses
+When you want to add support for a value in a given XyzContext where XyzContext is a subclass of `Context`, all you must do is override the request method in XyzContext. As long as the Language Dictionary scopes into the proper Context and you request the `dataLabel`, it should resolve to the desired value.
