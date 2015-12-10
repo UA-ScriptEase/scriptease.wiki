@@ -54,3 +54,45 @@ public String resolve(Context context) {
             + dataLabel + " >";
    }
 ```
+
+Without going into much detail, we can see a long if/else block (... I know... ) which handles various data request cases. This defines all the possible data one can request from a SimpleFragment, which asks its Context for the resolution. 
+
+Here's what a `KnowItContext` looks like:
+```java
+public class KnowItContext extends StoryComponentContext {
+          .
+          . //Constructors and stuff
+          .
+          .
+          StoryComponent
+        // The part we actually care about
+   /**
+    * Get the KnowIt's Binding
+    */
+   @Override
+   public KnowItBinding getBinding() {
+      return ((KnowIt) component).getBinding();
+   }
+
+   /**
+    * Get the KnowIt's Binding's Type
+    */
+   @Override
+   public String getType() {
+      final APIDictionaryInterpreter apiDictionary;
+      final String bindingType;
+
+      apiDictionary = this.getTranslator().getApiDictionary();
+      bindingType = apiDictionary.retrieveTypeCodeSymbol(getBinding()
+            .getType());
+
+      if (bindingType != null)
+         return bindingType;
+      else
+         return apiDictionary.retrieveTypeCodeSymbol(((KnowIt) component)
+               .getDefaultType());
+   }
+}
+```
+
+For example, if Language Dictionary says to insert the type of a `DoIt`'s parameter, we create a `SimpleFragment` with the `dataLabel = type` in a `KnowItContext`. From the `SimpleFragment` we would ask for the type, which knows to ask the `KnowItContext` for the `KnowIt`'s `Binding`'s type.
