@@ -21,3 +21,7 @@ We've implemented several subclasses of TransferHandler to deal with the drag an
  * `DefaultPickerTransferHandlerExportOnly` deals with beginning a drag operation from the default game object picker.
  * `LibraryTransferHandler` deals with importing of tree rows into the Library pane (promoting them to patterns) and exporting them into Stories.
  * `StartItTransferHandler` deals with dragging and dropping of Causes onto an Encounter.
+
+#How to Write TransferHandlers
+1. Create a new class and make it extend `TransferHandler`.
+2. Override any of the linked methods to change the drag and drop behaviour: [method list](http://docs.oracle.com/javase/6/docs/api/javax/swing/TransferHandler.html#method_summary)
