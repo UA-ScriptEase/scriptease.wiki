@@ -12,6 +12,9 @@ Unity has two different styles of scene file formats. Its default setting is to 
 
 Since the file format is YAML, we use SnakeYAML for input: http://code.google.com/p/snakeyaml/. YAML is a language for data description (sort of like XML), and is fully described at http://www.yaml.org/spec/1.2/spec.html. There's a handy YAML reference card here: http://www.yaml.org/refcard.html.
 
+##Type IDS
+http://docs.unity3d.com/Manual/ClassIDReference.html
+
 ##Configure Unity to save in YAML format
 1. Go to Edit -> Project Settings -> Editor
 2. In the Inspector window, find the Version Control dropdown. Select Metafiles as its value. This will enable "External Version Control support".
