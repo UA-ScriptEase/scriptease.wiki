@@ -102,3 +102,11 @@ Any request for a value which is undefined in the given Context returns an `"Uni
 
 #Adding support for new data accesses
 When you want to add support for a value in a given XyzContext where XyzContext is a subclass of `Context`, all you must do is override the request method in XyzContext. As long as the Language Dictionary scopes into the proper Context and you request the `dataLabel`, it should resolve to the desired value.
+
+#Adding additional Contexts
+In the case where you want to support additional Contexts, a few things must happen: 
+
+1. Create a subClass of Context, which overrides the desired request methods.
+2. Add this Context to ContextFactory so it can be created
+3. -[DEPRECATED]Create a unique Scope (Context) keyword in the apiDictionary.dtd && languageDictionary.dtd and match it to a if/else block in ScopeContext. This will allow for the changing (scoping) of context from the dictionaries.-
+4. Make sure to scope into this new context in your Dictionary Authoring before requesting the desired dataLabel.
