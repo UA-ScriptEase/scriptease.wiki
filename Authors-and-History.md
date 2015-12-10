@@ -11,7 +11,7 @@ name and describing what their relationship to the code is. Add yourself to the 
 <tr>
 <td style="background-color:rgb(241,194,50);width:66px;height:16px"><b>Signature</b></td>
 <td style="background-color:rgb(241,194,50);width:112px;height:16px"><b>Full Name</b></td>
-<td style="background-color:rgb(241,194,50);width:724px;height:16px"><b>&nbsp;History</b></td>
+<td style="background-color:rgb(241,194,50);width:724px;height:16px"><b>History</b></td>
 </tr>
 <tr>
 <td style="width:66px;height:48px">mattm / mcnaught</td>
@@ -76,7 +76,7 @@ becoming IIP in May 2009. Finished SE1 Behaviours with Jason, first IIP full tim
 <td style="width:112px;height:32px">Richard Zhao</td>
 <td style="width:724px;height:32px">Grad student 2007-present.  Occasionally got his hands on the codebase 
 to fix minor issues.  If you see a comment signed by this guy, beware, 
-bad things may happen.&nbsp; After all developers moved to ScriptEase II, Richard was the one maintaining the ScriptEase I codebase until 2012 when CMPUT250 abandoned ScriptEase I in favour of ScriptEase II.<br>
+bad things may happen. After all developers moved to ScriptEase II, Richard was the one maintaining the ScriptEase I codebase until 2012 when CMPUT250 abandoned ScriptEase I in favour of ScriptEase II.<br>
 </td>
 </tr>
 <tr>
@@ -116,7 +116,7 @@ bad things may happen.&nbsp; After all developers moved to ScriptEase II, Richar
 <tr>
 <td>czeto</td>
 <td>Alex Czeto</td>
-<td>WISEST student in summer 2012.&nbsp; SE2 user testing.</td>
+<td>WISEST student in summer 2012. SE2 user testing.</td>
 </tr>
 <tr>
 <td>jyuen</td>
@@ -170,7 +170,7 @@ bad things may happen.&nbsp; After all developers moved to ScriptEase II, Richar
 </tr>
 <tr>
 <td>Richard Zhao</td>
-<td>Behaviour Patterns / Reinforcement Learning&nbsp; - extending Maria's work , Behaviour Capture, Tiered Behaviour Architecture</td>
+<td>Behaviour Patterns / Reinforcement Learning - extending Maria's work, Behaviour Capture, Tiered Behaviour Architecture</td>
 </tr>
 <tr>
 <td>Yi Yang</td>
@@ -190,14 +190,28 @@ bad things may happen.&nbsp; After all developers moved to ScriptEase II, Richar
 </tr>
 <tr>
 <td>AmirAli Sharifi</td>
-<td>Companion Behaviours / Reinforcement Learning&nbsp; - extending Richard's work</td>
+<td>Companion Behaviours / Reinforcement Learning - extending Richard's work</td>
 </tr>
 </tbody>
 </table>
 
-<h2>Screen Shots</h2>
-<div style="display:block;text-align:center"><a href="https://sites.google.com/a/ualberta.ca/scriptease/development/authors/SE2_GUI-Jun15_2010.png?attredirects=0" imageanchor="1"><img border="0" height="250" src="https://sites.google.com/a/ualberta.ca/scriptease/development/authors/SE2_GUI-Jun15_2010.png" width="400"></a></div>
-<div style="text-align:center"><i>ScriptEase 2 GUI screenshot as of June 15, 2010</i><br>
-</div>
-<br>
-<br>
+#Screen Shots
+ScriptEase 2 GUI screenshot as of varying stages in development. 
+
+##June 15, 2010
+![](https://github.com/UA-ScriptEase/scriptease/blob/master/screenshots/SE2_GUI-Jun15_2010.png)
+
+##2011
+![](https://github.com/UA-ScriptEase/scriptease/blob/master/screenshots/ScriptEaseII2011.png)
+
+##2012
+![](https://github.com/UA-ScriptEase/scriptease/blob/master/screenshots/ScriptEaseII2012.png)
+
+##2013 beta 2.1
+![](https://github.com/UA-ScriptEase/scriptease/blob/master/screenshots/ScriptEaseII2013-beta2.1.png)
+
+##2013 beta 2.6
+![](https://github.com/UA-ScriptEase/scriptease/blob/master/screenshots/ScriptEaseII2013-beta2.6.png)
+
+##2014 beta 2.7
+![](https://github.com/UA-ScriptEase/scriptease/blob/master/screenshots/ScriptEaseII2014-beta2.7.png)
