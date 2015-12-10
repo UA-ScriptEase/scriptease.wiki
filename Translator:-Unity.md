@@ -51,7 +51,7 @@ Luckily, the other objects all have a field "m_GameObject: {fileID: #####}", whe
 
 If we have a script attached to the object, it is inside a "MonoBehaviour" document. It looks like this:
 
-``yaml
+```yaml
 --- !u!114 &46252944
 MonoBehaviour:
   m_ObjectHideFlags: 0
