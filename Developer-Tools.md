@@ -1,7 +1,6 @@
 #Eclipse
  * Web Address:http://www.eclipse.org
 
-
 ##Helpful Hotkeys
 You'll wind up using some of these all the time. You'll even try to use them in other software, and feel confused and bewildered when it does something else. Don't worry. That's natural.
 
@@ -93,3 +92,4 @@ I attempted to fix the methods where comparisons fail, but it still occurred. It
 So, in the meantime, ScriptEase will only be expected to work on Java 1.6. Maybe Java 1.7.* will provide a fix, or Java 1.8. We will have to try as they come out.
 
 If you happen to fix it, edit the ticket and let me know so I can give you a medal. -kschenk
+
