@@ -15,3 +15,42 @@ Language Dictionary: defines the language specific format of the code which shou
 1. **Format Resolution**  `FormatFragment`'s `resolveFormat(Collection format, Context context)` and `resolve(Context context)` methods are called recursively until there are all fragments have been resolved. This resolution is determined by the type of `Fragment` (eg. `SimpleFragment`, `ScopeFragment`, `SeriesFragment`, `LiteralFragment`, ...), the context in which the fragment resides, and the dataLabel (desired information) requested by the Language Dictionary author in that Fragment.
 1. **Compile and Save** Upon completion of Fragment resolution, If the `CodeGeneration` had any errors, the compilation step is skipped and the user is informed. 
 The module is then saved with the optional compile step.
+
+#Fragments and Context Resolution
+
+Fragments and Contexts are the key components of code resolution, they specify which value is desired and where to place it in the code. Fragments are the little bits of data or processing that ScriptEase needs to do, while Contexts are descriptions of where that data comes from. 
+
+The following is a snapshot of `SimpleFragment#resolve(...)`:
+
+```java
+public String resolve(Context context) {
+      super.resolve(context);
+      final String dataLabel = this.getDirectiveText();
+
+      // IF+ELSE BLOCK (fragment data = <dataLabel>)
+      if (dataLabel.equals(TranslatorKeywordManager.XML_NAME_FORMAT))
+         return context.getUniqueName(this.legalRange);
+      else if (dataLabel.equals(TranslatorKeywordManager.XML_TYPE_FORMAT)) {
+         String type = context.getType();
+         if (type.equals(Context.UNIMPLEMENTED) && !defaultText.isEmpty())
+            return defaultText;
+         else
+            return type;
+      } else if (dataLabel.equals(TranslatorKeywordManager.XML_CODE_FORMAT))
+         return context.getCode();
+      else if (dataLabel.equals(TranslatorKeywordManager.XML_VALUE_FORMAT)) {
+         return context.getValue();
+      } else if (dataLabel
+            .equals(TranslatorKeywordManager.XML_CONDITION_FORMAT))
+         return context.getCondition();
+      else if (dataLabel.equals(TranslatorKeywordManager.XML_COMMENT_FORMAT))
+         return context.getNotes();
+      else if (dataLabel.equals(TranslatorKeywordManager.XML_SLOT))
+         return context.getSlot().getKeyword();
+      else if (dataLabel.equals(TranslatorKeywordManager.XML_FORMATTED_VALUE))
+         return context.getFormattedValue();
+
+      return "<Simple Fragment was unable to be resolved for data: "
+            + dataLabel + " >";
+   }
+```
