@@ -89,18 +89,23 @@ The `slots` list has a `defaultFormat` attribute that must reference a format in
 
 
 #Maps
-
 Maps are provided to allow for arbitrary mapping of data that may not have been covered by the API. This greatly increases the flexibility of API Dictionary, as the Translator author may use them to cover areas undeveloped in the current code generation.
+```xml
 <!ELEMENT maps (map)+>
 <!ELEMENT map (entry)+>
 <!ATTLIST map
    id   ID   #REQUIRED
    default   CDATA   #REQUIRED
 >
-Attributes
+```
 
-ID	Unique ID used internally by ScriptEase and XML to reference this map
-Default	Default value you want non-entries to take since they are not specified
-Content
+###Attributes
+|||
+|---|---|
+|ID|	Unique ID used internally by ScriptEase and XML to reference this map|
+|Default|	Default value you want non-entries to take since they are not specified|
 
-Entry	Key-value pair of an entry in the map.  Entry is an XML element with a 'key' attribute to store the key, and the element's text content is the value.
+###Content
+|||
+|---|---|
+|Entry|	Key-value pair of an entry in the map.  Entry is an XML element with a 'key' attribute to store the key, and the element's text content is the value.|
