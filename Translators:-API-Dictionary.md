@@ -65,26 +65,30 @@ Types are the game-supported Types (simple and complex).
 |gui| GUI provides an optional place to specify the GUI object associated with setting the value of this Type. Possibilities are currently : "JTextField", "JComboBox", and "JSpinner".|
 
 #Slots
-A slot is our name for a specific game event hook. They are used in code generation and File I/O systems to know when that script will be fired and where that script file goes.
+A slot is our name for a specific game event hook. They are used in code generation and File I/O systems to know when that script will be fired and *where* that script file goes.
 
-The slots list has a `defaultFormat` attribute that must reference a format in the Language Dictionary. defaultFormat is the format that should be used to start code generation for any slot that does not specify a different starting format. It's used to distinguish between different styles of file, like NWN's difference between the usual int main(){} file and the conversation conditional scripts that do not have a main, but an int StartingConditional() { instead.
+The `slots` list has a `defaultFormat` attribute that must reference a format in the Language Dictionary. `defaultFormat` is the format that should be used to start code generation for any slot that does not specify a different starting format. It's used to distinguish between different styles of file, like NWN's difference between the usual `int main(){}` file and the conversation conditional scripts that do not have a main, but an `int StartingConditional() {` instead.
+```xml
 <!ELEMENT slot (displayName, implicits?, parameters?)>
 <!ATTLIST slot
    keyword   ID         #REQUIRED
 >
-Attributes
+```
 
-Keyword
-Unique ID used internally by ScriptEase and XML to reference this Slot
-Content
+###Attributes
+|||
+|---|---|
+|Keyword|Unique ID used internally by ScriptEase and XML to reference this Slot|
 
-displayName
-The display name is required and is what may be displayed to the user when selecting the appropriate Slot.
-implicits
-List of KnowIts that can be inferred from the Slot. (Example: NWN's OnBlocked Slot allows us to get the Blocker with an implicit GetBlocker() call, and so we reference the appropriate DoIt here.
-parameters
-List of implicit KnowIts that should be added to function generation for that Slot. (Example: Pinball's kSwitchRising needs the switchId, desc, and theEvent parameters in every function generated).
-Maps
+###Content
+|||
+|---|---|
+|displayName|The display name is required and is what may be displayed to the user when selecting the appropriate Slot.|
+|implicits|List of KnowIts that can be inferred from the Slot. (Example: NWN's OnBlocked Slot allows us to get the Blocker with an implicit GetBlocker() call, and so we reference the appropriate DoIt here.|
+|parameters|List of implicit KnowIts that should be added to function generation for that Slot. (Example: Pinball's kSwitchRising needs the switchId, desc, and theEvent parameters in every function generated).|
+
+
+#Maps
 
 Maps are provided to allow for arbitrary mapping of data that may not have been covered by the API. This greatly increases the flexibility of API Dictionary, as the Translator author may use them to cover areas undeveloped in the current code generation.
 <!ELEMENT maps (map)+>
