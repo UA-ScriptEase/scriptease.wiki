@@ -32,3 +32,49 @@ To create an implicit, write the implicit name in <equality signs> just like par
 
 **Labels**
 Labels show up beside the story component panel. Commonly used labels for effects are "NOW" or "TODO". Multiple labels can be added by separating them with commas.
+
+**Add CodeBlock**
+Causes and Effects have an additional button: the Add CodeBlock button. This will add a CodeBlock to the Story Component. Since Causes can only have one CodeBlock, adding another one will turn it into an Effect.
+
+###Editing a CodeBlock
+Causes and Effects have CodeBlocks. Here are its fields:
+
+**Delete CodeBlock**
+If there is more than one CodeBlock, we can delete a CodeBlock from the editor. 
+
+**Subject**
+This sets the subject for the CodeBlock. Subjects in the list come from parameters whose types have slots.
+
+**Slot**
+This allows the user to set slots for the code block. These come from the subject selected. Subjects with multiple types will show only the slots in common.
+
+**Implicits**
+Implicits for the slot show up beside implicits. These cannot be edited yet, and when they can be edited they will be edited in a different editor. They are listed so the user knows which ones can be displayed in the name.
+
+**Includes**
+Includes are names of include files necessary for a CodeBlock. This is a simple string, so make sure you get it right.
+
+**Types**
+The return type of the code block. For most Causes and Effects, this should be set to Void. Note that "Void" is not the same as not selecting anything! However, some CodeBlocks can return other objects, such as for Effects used in Descriptions. The return type must be set correctly here.
+
+####Editing Parameters
+CodeBlocks may have multiple parameters. These are created and edited in the Parameters Panel.
+
+**+**
+Adds a parameter to the CodeBlock. 
+
+**-**
+Removes the parameter from the CodeBlock.
+
+**Name**
+Sets the name of the parameter. Note that this will not update the name anywhere else, such as in the name of the Story Component or anywhere that the Parameter is mentioned in the Code Editor Panel.
+
+**Types**
+The possible types that the Parameter can be.
+
+**Default Type**
+The default type. This matters mostly for the default binding. 
+
+**Default Binding**
+For default types that allow a default binding, it can be set here. 
+
