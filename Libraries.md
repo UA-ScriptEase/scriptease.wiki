@@ -1,0 +1,18 @@
+# Libraries
+##AspectJ
+
+###AspectJ in Eclipse with AJDT
+
+1. Open Help -> Eclipse Marketplace..., search for AJDT, and install the appropriate one for your version of Eclipse (I'm using 'Indigo', for example).
+   * If Marketplace not available (perhaps you have an older version of eclipse): use the "Install Software" method:
+       1. In eclipse choose Help -> Install New Software... 
+       1. Go to the Available Software tab, choose Add Site...
+       1. In Location field enter: http://download.eclipse.org/tools/ajdt/35/update (depending on your installation of eclipse, the 35 here may change to 36 for eclipse 3.6, etc)
+       1. Check the required AJDT updates as well as the two optional updates.
+       1. Click the next button, click the finish button, restart Eclipse when it asks.
+2. Right click on SE2 project in Eclipse, choose Configure -> Convert to AspectJ Project
+
+A nice tutorial can be found here: http://www.eclipse.org/aspectj/doc/released/progguide/starting-aspectj.html
+
+###AspectJ for building Jar files
+To generate Jar files with ANT, you must first install the latest stable release of the vanilla Aspect J package that can be found at their [download site](http://www.eclipse.org/aspectj/downloads.php) into your home directory (see our ANT docs for details). It's required to be installed separate from AJDT because AJDT repackages AspectJ in gross ways, and we need to include the AspectJ runtime in the jar for Aspects to work. It'll download a jar that is an installer. Run it.
