@@ -20,7 +20,7 @@ The file format is that of Java [Properties](https://en.wikipedia.org/wiki/.prop
 
 ##Mandatory and Suggested Keys
 |Mandatory|	Suggested  |	 Key                 |	Type |
-|---------|----------------|-------------------------|-------|
+|:-------:|:--------------:|-------------------------|-------|
 |X        |                |   NAME                  |	String|
 |X        |                |API_DICTIONARY_PATH	     |Path    |
 |X        |                |LANGUAGE_DICTIONARY_PATH |	Path |
@@ -31,3 +31,39 @@ The file format is that of Java [Properties](https://en.wikipedia.org/wiki/.prop
 |         | X              |GAME_DIRECTORY           |Path |
 |         | X              |ICON_PATH                | Path |
 |         | X              |SUPPORTS_TESTING         |Boolean string for Boolean.parseBoolean(String)|
+
+More keys can be specified as needed by the Translator author. Below is an example Translator file based off of a fictional game.
+
+```
+# ==========================================================
+#    Adventures of Sherlock Holmes Translator Definition
+# ==========================================================
+
+# --- Required data--- 
+NAME=Adventures of Sherlock Holmes
+API_DICTIONARY_PATH=resources/apidictionary.xml
+LANGUAGE_DICTIONARY_PATH=resources/languageDictionary.xml
+GAME_MODULE_PATH=io/SherlockAdventureReader.class
+
+# --- Suggested Data ---
+INCLUDES_DIR=resources/includes
+SUPPORTED_FILE_EXTENSIONS=adv
+COMPILER_PATH=C:/Program Files/Sherlock Holmes/utils/compiler.exe
+GAME_DIRECTORY=C:/Program Files/Sherlock Holmes
+ICON_PATH=resources/SherlockIcon_Small.gif
+SUPPORTS_TESTING=true
+
+# --- Optional Data ---
+GAME_DIRECTORY=C:/Program Files/Sherlock Holmes
+```
+
+#API and Language Dictionaries
+
+#GameModule Implementation
+An implementation of the `GameModule` interface must be provided so that ScriptEase has access to all of the game data required to be able to generate scripts.
+
+The GameModule implementation must:
+1. be loadable as a Java class that implements GameModule.class
+2. never contradict the interface as defined in GameModule's documentation. 
+
+Aside from those conditions, the Translator author is allowed to perform whatever actions they feel necessary to access game information and convert it to ScriptEase data as well as writing generated data back to the game (if possible). This could include reading and writing from files or connecting to a database.
