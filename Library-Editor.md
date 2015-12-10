@@ -23,7 +23,6 @@ When any Component is clicked, the Component Descriptors will update. They perfo
 | Field|Description|
 |------|-----------|
 |Visible|	Deselecting this will make the component not show up in the Library Pane when editing a story. This is especially useful for creating descriptions because they use effects; the effects are usually not used as actual effects, so they can then be hidden.
-
 It would also be useful to hide components that do not currently work correctly without completely deleting them.|
 |Name	|This is the name of the Story Component.
 
