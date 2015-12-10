@@ -83,13 +83,15 @@ The Code Editor is where the majority of CodeBlock functionality is implemented.
 
 There are a few different types of fragments that may be added using the top toolbar. They are either containers which may contain other fragments, or individual fragments that may not contain other fragments.
 
-**Line**	Container. All fragments added inside of the line fragment will appear on a new line in code generation.
-**Indent** 	Container. All fragments added inside of the indent fragment will appear indented in code generation. It is possible to add multiple line fragments inside of one indent fragment in order to have all lines indented. 
-**Scope** 	Container. 
-**Series** 	Container.
-**Simple** 	Individual. 
-**Literal** 	Individual. Inserts the literal string into code. 
-**Reference**	Individual.  
-**Delete** 	Deletes the selected fragment.
-**Up** 	Moves the fragment either up or left depending on which way the parent container is oriented.
-**Down**	Moves the fragment either down or right depending on which way the parent container is oriented. 
+|Type|Description|
+|---|---|
+|Line|	Container. All fragments added inside of the line fragment will appear on a new line in code generation.|
+|Indent| 	Container. All fragments added inside of the indent fragment will appear indented in code generation. It is possible to add multiple line fragments inside of one indent fragment in order to have all lines indented. |
+|Scope| 	Container. |
+|Series| 	Container.|
+|Simple| 	Individual. |
+|Literal| 	Individual. Inserts the literal string into code. |
+|Reference|	Individual.  |
+|Delete| 	Deletes the selected fragment.|
+|Up| 	Moves the fragment either up or left depending on which way the parent container is oriented.|
+|Down|	Moves the fragment either down or right depending on which way the parent container is oriented. |
