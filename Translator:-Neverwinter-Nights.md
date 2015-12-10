@@ -45,8 +45,8 @@ We use Story Points as tags in Journal categories, whose length cannot exceed 32
 To convert a Story Point to a 32 character unique name, call SE2_Story_GetUnique32CharName(string name, int uniqueID); from i_se_story.
 
 #Visual Binary Diff
-Systems Supported: Windows, Linux
-Web Address:http://www.cjmweb.net/vbindiff/
+* Systems Supported: Windows, Linux
+* Web Address:http://www.cjmweb.net/vbindiff/
 
 ##Description
 Tool for viewing two sets of binary data. It displays the binary as hexidecimal strings, and simultaneously shows the ASCII interpretation of the hex. Also has searching capabilities, and other neat features.
