@@ -4,8 +4,7 @@
 |-----------|-----|
 |GameModule|Project|
 |Area	|Scene|
-|Game Object|
-|Game Object|
+|Game Object|Game Object|
 |Script|Component (Script subtype) |
 
 #File Format
