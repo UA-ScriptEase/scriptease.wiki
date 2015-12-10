@@ -36,6 +36,18 @@ Notes are only structural. Adding a note should not impact the way a script is r
 #Complex Story Components
 Complex Story Components are Story Components that collect together other Story Components and add some additional stuff - like function calls, for example.
 
+##ScriptIt
+A representation for one or more functions which will be generated into code.
+ScriptIts contain one or more CodeBlocks which contains code to execute and may also contain a slot reference, and the subject on which the script is fired.
+CodeBlocks do not necessarily need to have their subject and slot defined. If neither is provided, they will inherit the subject and/or slot from their ScriptIt parent's CodeBlock.
+There are three typical usages for ScriptIts.
+* Effect: ScriptIt with one or more CodeBlocks usually without a subject and slot (since they inherit from their Cause CauseIt). These ScriptIts do not have children.
+* CauseIt: See the subpage.
+* ControlIt: See the subpage.
+ScriptIts are a generic representation of a function calls in a script. They can be user defined, or API driven and may or may not be shareable across multiple games.
+CodeBlocks have a types which represents the return type of the method call
+CodeBlocks may or may not have parameters (arguments)
+CodeBlocks may or may not have implicit parameters which will not appear in the header of the function
 ##AskIt
 The AskIt story component represents conditional statements to the story author.
 
@@ -51,3 +63,5 @@ Represented as a series of if, else if statements, where each statement composes
 if (choice >= 0 && choice < 50) { ... }
 ```
 By default there are two choices, each with 50 probability. The number is not a percent or measurement. A larger number simply means a choice has a greater chance of being selected relative to its counterparts. Choices can be added indefinitely. All subsequent choices can also be removed (except for the default two).
+
+
