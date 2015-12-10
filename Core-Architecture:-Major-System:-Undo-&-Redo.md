@@ -30,3 +30,13 @@ UndoManager.getInstance().endUndoableAction();
 ```
 
 That's it! Debug it like mad and then party like it's 1999.
+
+##Sidenote on `FieldModifications`
+If you are undoing and redoing a field, you can easily create a new Advice using the `FieldModification` class. The content of the Advice will be as follows:
+```java
+Modification mod = new FieldModification<TypeOfTheValue>(newValue, oldValue) {
+ @Override
+ public void setOp(TypeOfTheValue value) {
+ owner.setValue(value);
+ }
+```
