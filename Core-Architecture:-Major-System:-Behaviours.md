@@ -35,7 +35,7 @@ Layout:
  * Implicit panel: This represents the behaviour initiator / responder KnowItBindingUninitialized.  Drag these into components below to link it to components dragged into the intiator / responder slots in the story view.
  * Task panel: Drag story components into here.
 
-Work To Be Done
+#Work To Be Done
  * As mentioned above, there should be support for tasks to be selected based on condition. 
  * Code generation is a big challenge.  A priority queue should be used. Look into i_se_behav.nss in NWN translator -> resources -> includes for the SEI NWN-side implementation. A lot of functionality can probably be reused.
  * Priorities are implemented model side, but they will need to play a part in the queue.
