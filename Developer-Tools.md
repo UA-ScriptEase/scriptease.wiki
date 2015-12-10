@@ -35,6 +35,37 @@ You'll wind up using some of these all the time. You'll even try to use them in 
  * When you are inter-file searching, make sure you are in "File Search" instead of "Java Search". There is an 87.3% higher chance of finding what you were looking for.
 
 ##Debugging
+The best and easiest way to begin debugging is by using Eclipse's built in debugging tool. Instead of running your program by pressing "Run", click on the "Debug" button, which looks like a bug. Your program will run exactly like usual. However, by double clicking line numbers in your code, you can insert breakpoints. Note that only lines that actually do something will work. 
+
+Breakpoints cause your program to pause when they are reached. Eclipse should prompt you to switch to the Debug perspective when this happens. If not, switch to it by going to Window -> Open Perspective -> Debug. A few controls will be visible near the top of the screen. From here, you can resume your program, stop it, or step through it. Stepping is the important part.
+
+The first arrow, Step Into, steps you through each method, going into each method that is called. This includes all Java files, so if you are using the JRE instead of the JDK, you won't be able to see what is happening. Step Into is useful if you want to start at the top of a call heirarchy and find out where the program breaks or does something unexpected. The hotkey for Step Into is F5.
+
+The second arrow, Step Over, steps over the method call and goes to the next line. This is useful for lines where you are sure there is no problem. For example, you most likely don't want to go into every "new ArrayList<String>()" to see if the ArrayList is being correctly created. The hotkey for Step Through is F6.
+
+Now, sometimes you accidentally step into a gigantic method, then find yourself stepping over each method in there until you get out of it. But there's an easier way: Step Return. The third arrow gets you back to the original method after stepping into another method. 
+
+As you are stepping through, you can use the top right frame to see currently active Variables and their values. 
+
+If you want to see what a method will evaluate to, highlight it in your code and press "CTRL+SHIFT+I" to "Investigate" it. 
+
+These tools are what you will use most often, but there are more. Go to the Eclipse Website to learn more about all of the functionality of the debug tool.
+
+###Debugging Translators
+If you are working with translators and compiling them with ANT outside of Eclipse, you might not be able to debug them. This is because they need to be compiled with debug mode set to true to give the compiler more information. 
+
+For the Neverwinter Nights translator, the translator is compiled by adding the flag "-Ddebug.mode=true" to the command. So it would read something like "ant install -Ddebug.mode=true". You can then hit Debug on ScriptEase in Eclipse like usual, and it will respect the breakpoints you add to the translator files. 
+
+###Finding Memory Leaks
+There have been issues with memory leaks. These usually stem from our various observers not getting garbage collected. Our classes that handle observers, ObserverManagers, hold observers in a map to Weakly Referenced objects. This means that the map will automatically remove elements whose keys are no longer referenced anywhere else in the program.
+
+Another useful tool for real time statistics is JVM Monitor. Search for it on the marketplace.
+
+By using the Memory Analyzer Tool in Eclipse, you can find out which objects are taking up a lot of memory. The creation of the highest object might not be the reason for the memory leak; maybe something else is creating them, and that isn't getting garbage collected because it calls a specific function in another class. But it does help you get an idea of where to begin looking.
+
+There is a great tutorial on how to set up a Leak Suspects Report at [Vogella.com](http://www.vogella.com/tutorials/EclipseMemoryAnalyzer/article.html). 
+
+After you have generated the report, a pie chart will display. Click on "System Overview" at the top, then click on "Top Consumers" to see a more detailed pie chart.
 
 ## Building Woes
 Sometimes you will have to start Eclipse anew. Your project may no longer build or compile correctly. AJDT may produce obscure errors like "NullPointerException. Compile Error : null" that turn up nothing useful on Google. 
@@ -44,3 +75,21 @@ To fix this, follow the following instructions until the projects compile succes
 1. Clean your project (Build -> Clean -> Clean All Projects)
 2. Remove your projects and readd them. Remember to clean again.
 3. If all else fails, start a new workspace and add your projects to it.
+
+##Specific Problem Resolutions
+###Corrupted Header in Jar
+So you're compiling as usual, ANT doesn't complain, and everything is wonderful. But then you try to compile the translator, and things get weird. It begins to complain about corrupted Jar file. You attempt to discover the problem by opening the Jar itself, but that just pops up an error dialog with "Corrupted Header!" Now what? Why would this happen?
+
+It happens because your manifest file in the Jar has a broken header. This happens sometimes when you commit. So just git commit again, and then try compiling. Your Jars should be working again.
+
+###llegalArgumentException: "Comparison Method Violates Its General Contract"
+
+No one expects the Java Timquisition!
+
+The cause of this is that Java 1.7 switched out MergeSort for TimSort. This makes Collections.sort more efficient, but, as far as I understand it, also throws an exception when two equal objects do not return 0. And of course, the printed stack trace only has references to JDK classes, so good luck finding out where it happened.
+
+I attempted to fix the methods where comparisons fail, but it still occurred. It seems to happen on "swingComponent.remove();" and "removeAll()" methods, even though we didn't make up our own. 
+
+So, in the meantime, ScriptEase will only be expected to work on Java 1.6. Maybe Java 1.7.* will provide a fix, or Java 1.8. We will have to try as they come out.
+
+If you happen to fix it, edit the ticket and let me know so I can give you a medal. -kschenk
