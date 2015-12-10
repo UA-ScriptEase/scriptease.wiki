@@ -74,7 +74,7 @@ Remember to compile the jar with debugMode="true" otherwise you won't get very f
 
 If you ever need to fix the wiki or website jar because it's horribly broken (which should never happen except by accidentally using the wrong target), then follow this guide. 
 
-<ol><li> Navigate to the wiki docs folder*
+<ol><li> Navigate to the wiki docs folder
 </li>
 <li> Type <code>rm -f ScriptEase.jar; ln -s <i>/absolute/path/to/desired/jar</i>/ScriptEase.jar</code>
 </li>
