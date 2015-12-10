@@ -95,3 +95,10 @@ There are a few different types of fragments that may be added using the top too
 |Delete| 	Deletes the selected fragment.|
 |Up| 	Moves the fragment either up or left depending on which way the parent container is oriented.|
 |Down|	Moves the fragment either down or right depending on which way the parent container is oriented. |
+
+##Description Graphs
+Description graphs are a group of similar descriptions.  Every description graph path acts similarly to a single description, with its corresponding effect.
+
+To create a description graph, start by creating a new Description in the File -> New menu.  Then you make the paths you want by using the graph editor menu, similar to story points.  Make sure the return type is the same as the effects that you will be using. 
+
+Select the path you want to correspond to your specific effect using the selection tool.  Drag the effect into the effect box above the description graph.  It should now appear in the box.  Repeat these steps for all other possible paths.
