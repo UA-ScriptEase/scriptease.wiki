@@ -1,5 +1,5 @@
-#Atomic
-Atomic Story Components are the simplest form of Story Component. They do not contain any children, and represent a simple piece of a function like a function call or variable.
+#Atomic Story Components
+Atomics are the simplest form of Story Component. They do not contain any children, and represent a simple piece of a function like a function call or variable.
 
 ##KnowIt and KnowItBindings
 KnowIts can be thought of as variables in code. They represent a piece of data within a script and can be bound to a value (simple type) or object (complex type).
@@ -32,3 +32,22 @@ The reason we separate these is so that we do not save any code in the saved sto
 
 ##Notes
 Notes are only structural. Adding a note should not impact the way a script is run. We can add a note format in the language dictionary to generate comments in code, but we should never generate anything else with them.
+
+#Complex Story Components
+Complex Story Components are Story Components that collect together other Story Components and add some additional stuff - like function calls, for example.
+
+##AskIt
+The AskIt story component represents conditional statements to the story author.
+
+Constructed with a boolean typed KnowIt that represents the if-condition
+Maintains 2 `StoryItemSequence` (generic containers) as children
+* If-Block - the `StoryComponent` list which should be run if the condition is true
+* Else-Block - the `StoryComponent` list which should be run if the condition is false
+
+##PickIt
+The `PickIt` component represents a choice between `StoryComponentContainer`s with a given probability each.  The selected `StoryComponentContainer` will then execute all children components.
+Represented as a series of if, else if statements, where each statement composes of boundary numbers. eg. if a choice had a probability of 50 and it was the first choice, the code would generate as follows:
+```
+if (choice >= 0 && choice < 50) { ... }
+```
+By default there are two choices, each with 50 probability. The number is not a percent or measurement. A larger number simply means a choice has a greater chance of being selected relative to its counterparts. Choices can be added indefinitely. All subsequent choices can also be removed (except for the default two).
