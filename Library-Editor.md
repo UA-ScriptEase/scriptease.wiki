@@ -20,9 +20,15 @@ Click on a Story Component and either use *Edit* > *Delete*, or hit the Delete k
 #Editing a Story Component
 When any Component is clicked, the Component Descriptors will update. They perform the following functions:
 
-| Field|Description|
-|------|-----------|
-|Visible|	Deselecting this will make the component not show up in the Library Pane when editing a story. This is especially useful for creating descriptions because they use effects; the effects are usually not used as actual effects, so they can then be hidden.It would also be useful to hide components that do not currently work correctly without completely deleting them.|
-|Name	|This is the name of the Story Component.
-To create a parameter binding, write the parameter name in <equality signs>. This will cause the binding to show up as a red box in the finished panel, and allow the user to drag in parameters. To create an implicit, write the implicit name in <equality signs> just like parameters. This will cause the implicit to show up as a green tube, which can be used by the user.|
-|Labels	|Labels show up beside the story component panel. Commonly used labels for effects are "NOW" or "TODO". Multiple labels can be added by separating them with commas.|
+
+**Visible**
+Deselecting this will make the component not show up in the Library Pane when editing a story. This is especially useful for creating descriptions because they use effects; the effects are usually not used as actual effects, so they can then be hidden.It would also be useful to hide components that do not currently work correctly without completely deleting them.
+
+**Name**
+This is the name of the Story Component.
+To create a parameter binding, write the parameter name in <equality signs>. This will cause the binding to show up as a red box in the finished panel, and allow the user to drag in parameters.
+
+To create an implicit, write the implicit name in <equality signs> just like parameters. This will cause the implicit to show up as a green tube, which can be used by the user.
+
+**Labels**
+Labels show up beside the story component panel. Commonly used labels for effects are "NOW" or "TODO". Multiple labels can be added by separating them with commas.
