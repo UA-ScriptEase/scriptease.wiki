@@ -4,6 +4,8 @@ The purpose of the Logging Aspect is to facilitate the logging of actions, progr
 
 When an uncaught exception is hit, the MemoryHandler flushes its logs to the NetworkHandler and to file.
 
+The logging system uses the built in Java Logging system. Please refer to that for any questions regarding Loggers, Handlers, and Filtering.
+
 #Custom Handlers
 In order to implement the desired behaviour we have created some custom ScriptEase Handlers.
 
