@@ -142,76 +142,37 @@ bad things may happen. After all developers moved to ScriptEase II, Richard was 
 </table>
 
 #Researchers
-<table border="1" cellspacing="0">
-<tbody>
-<tr>
-<td style="background-color:rgb(241,194,50);width:112px;height:16px"><b>Full Name</b></td>
-<td style="background-color:rgb(241,194,50);width:724px;height:16px"><b>Description / Research Contributions</b></td>
-</tr>
-<tr>
-<td>Duane Szafron</td>
-<td>Ran the ScriptEase project from start to finish.</td>
-</tr>
-<tr>
-<td>James Redford</td>
-<td>Started the ScriptEase project - Encounter Patterns</td>
-</tr>
-<tr>
-<td>Jeff Siegel</td>
-<td>Dialogue Patterns</td>
-</tr>
-<tr>
-<td>Curtis Onuczko</td>
-<td>Quest Patterns</td>
-</tr>
-<tr>
-<td>Maria Cutumisu</td>
-<td>Behaviour Patterns / Reinforcement Learning, Multi-Queue Interruptible/Resumable Behaviour Architecture</td>
-</tr>
-<tr>
-<td>Richard Zhao</td>
-<td>Behaviour Patterns / Reinforcement Learning - extending Maria's work, Behaviour Capture, Tiered Behaviour Architecture</td>
-</tr>
-<tr>
-<td>Yi Yang</td>
-<td>ScriptEase Compiler Optimization</td>
-</tr>
-<tr>
-<td>Marcus Trenton</td>
-<td>Quest Patterns - extending Curtis' work</td>
-</tr>
-<tr>
-<td>Christopher Kerr</td>
-<td>Intentional Dialogue</td>
-</tr>
-<tr>
-<td>Neesha Desai</td>
-<td>Describers, Emotions</td>
-</tr>
-<tr>
-<td>AmirAli Sharifi</td>
-<td>Companion Behaviours / Reinforcement Learning - extending Richard's work</td>
-</tr>
-</tbody>
-</table>
+|Full Name|Description & Contributions |
+|---------|----------------------------|
+|Duane Szafron|Ran the ScriptEase project from start to finish.|
+|James Redford|Started the ScriptEase project - Encounter Patterns|
+|Jeff Siegel|Dialogue Patterns|
+|Curtis Onuczko|Quest Patterns|
+|Maria Cutumisu| Behaviour Patterns / Reinforcement Learning, Multi-Queue Interruptible/Resumable Behaviour Architecture|
+|Richard Zhao|Behaviour Patterns / Reinforcement Learning - extending Maria's work, Behaviour Capture, Tiered Behaviour Architecture|
+|Yi Yang|ScriptEase Compiler Optimization|
+| Marcus Trenton | Quest Patterns - extending Curtis' work |
+| Christopher Kerr | Intentional Dialogue|
+| Neesha Desai | Describers, Emotions|
+| AmirAli Sharifi | Companion Behaviours / Reinforcement Learning - extending Richard's work |
 
 #Screen Shots
 ScriptEase 2 GUI screenshot as of varying stages in development. 
 
 ##June 15, 2010
-![](https://github.com/UA-ScriptEase/scriptease/blob/master/screenshots/SE2_GUI-Jun15_2010.png)
+![](http://i.imgur.com/TNqMzvQ.png)
 
 ##2011
-![](https://github.com/UA-ScriptEase/scriptease/blob/master/screenshots/ScriptEaseII2011.png)
+![](http://i.imgur.com/4qHlrSN.png)
 
 ##2012
-![](https://github.com/UA-ScriptEase/scriptease/blob/master/screenshots/ScriptEaseII2012.png)
+![](http://i.imgur.com/ZkheDY4.png)
 
 ##2013 beta 2.1
-![](https://github.com/UA-ScriptEase/scriptease/blob/master/screenshots/ScriptEaseII2013-beta2.1.png)
+![](http://i.imgur.com/b5VvU3k.png)
 
 ##2013 beta 2.6
-![](https://github.com/UA-ScriptEase/scriptease/blob/master/screenshots/ScriptEaseII2013-beta2.6.png)
+![](http://i.imgur.com/Z1dIf9g.png)
 
 ##2014 beta 2.7
-![](https://github.com/UA-ScriptEase/scriptease/blob/master/screenshots/ScriptEaseII2014-beta2.7.png)
+![](http://i.imgur.com/nTJszcF.png)
