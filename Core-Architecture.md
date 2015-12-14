@@ -2,7 +2,7 @@
 >
 > -- MechWarrior 3 <a href="https://www.youtube.com/watch?v=AUZRwwpJRN4" target="_blank">Shadowcat Power Up Sequence</a>
 
-![](https://github.com/UA-ScriptEase/scriptease/blob/master/screenshots/ScriptEaseSystemDiagramMay2012.jpg)
+![](http://i.imgur.com/TXREEt9.jpg)
 *System sketch circa May 2012*
 
 ScriptEase shares some concepts with compiler design, but instead of taking typed code and transforming that to machine language, it allows the user to construct a model to be transformed into a programming language. So it's akin to an editor+compiler or an editor+precompiler, depending on how rigid your definition of compiler is.
