@@ -160,19 +160,31 @@ bad things may happen. After all developers moved to ScriptEase II, Richard was 
 ScriptEase 2 GUI screenshot as of varying stages in development. 
 
 ##June 15, 2010
+<a href="http://i.imgur.com/TNqMzvQ.png" target="_blank">
 ![](http://i.imgur.com/TNqMzvQ.png)
+</a>
 
 ##2011
+<a href="http://i.imgur.com/4qHlrSN.png" target="_blank">
 ![](http://i.imgur.com/4qHlrSN.png)
+</a>
 
 ##2012
+<a href="http://i.imgur.com/ZkheDY4.png" target="_blank">
 ![](http://i.imgur.com/ZkheDY4.png)
+</a>
 
 ##2013 beta 2.1
+<a href="http://i.imgur.com/b5VvU3k.png" target="_blank">
 ![](http://i.imgur.com/b5VvU3k.png)
+</a>
 
 ##2013 beta 2.6
+<a href="http://i.imgur.com/Z1dIf9g.png" target="_blank">
 ![](http://i.imgur.com/Z1dIf9g.png)
+</a>
 
 ##2014 beta 2.7
+<a href="http://i.imgur.com/nTJszcF.png" target="_blank">
 ![](http://i.imgur.com/nTJszcF.png)
+</a>
