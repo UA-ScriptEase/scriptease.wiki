@@ -28,7 +28,7 @@ This will use the NWN translator as an example. Each translator will have its ow
 
 1. Go to File->New->Java Project
 1. Name the project. I'll call mine NWN Translator (Trunk)
-1. Navigate to the translator source root directory. This will be inside `translators_src/` (a sibling directory to `scriptease2`)
+1. Navigate to the translator source root directory. This will be inside `translators_src/` (a sibling directory to `scriptease2`) ![](http://i.imgur.com/HFoBJKp.png)
 4. Press "Next"
 5. Again, make sure the "Default output folder" ends with a `/bin`
 6. On the "Projects" tab, "Add..." the relevant ScriptEase2 project.
@@ -62,3 +62,5 @@ Note that this only works on Linux at the moment.
     * Manual Build: compile
     * Auto build: install
     * During a clean: clean
+
+![](http://i.imgur.com/8uBIwrL.png)
