@@ -45,6 +45,8 @@ If ScriptEase II is installed under Program Files, Java must be run with Adminis
 #Reporting Bugs
 Bug reports should be created as [GitHub Issues](https://github.com/UA-ScriptEase/scriptease/issues). Log in to create a new issue and include what you were doing and relevant files. 
 
+The legacy tracking system can be found here: https://www.pivotaltracker.com/n/projects/245293
+
 #For Developers
 See the sidebar for documentation on architecture and various subsystems. 
 
