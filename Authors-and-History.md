@@ -34,16 +34,16 @@ name and describing what their relationship to the code is. Add yourself to the 
 #Researchers
 | Name             | Contact                     | Description & Contributions |
 |------------------|-----------------------------| ----------------------------|
-|Duane Szafron     | - | Ran the ScriptEase project from its inception in 2002 until its open-sourcing in 2015 |
+|Duane Szafron     | duane [at] cs.ualberta.ca | Ran the ScriptEase project from its inception in 2002 until its open-sourcing in 2015 |
 |James Redford     | - | Started the ScriptEase project - Encounter Patterns|
 |Jeff Siegel       | - | Dialogue Patterns|
 |Curtis Onuczko    | - | Quest Patterns|
 |Maria Cutumisu    | - | Behaviour Patterns / Reinforcement Learning, Multi-Queue Interruptible/Resumable Behaviour Architecture|
-| [Richard Zhao](http://github.com/zhaorichard)      | contact@richardzhao.com / http://richardzhao.com | Behaviour Patterns / Reinforcement Learning - extending Maria's work, Behaviour Capture, Tiered Behaviour Architecture|
+| [Richard Zhao](http://github.com/zhaorichard)      | contact [at] richardzhao.com / http://richardzhao.com | Behaviour Patterns / Reinforcement Learning - extending Maria's work, Behaviour Capture, Tiered Behaviour Architecture|
 |Yi Yang           | - | ScriptEase Compiler Optimization|
 | Marcus Trenton   | - | Quest Patterns - extending Curtis' work |
 | Christopher Kerr | - | Intentional Dialogue|
-| [Neesha Desai](http://github.com/akajb84) | neesha@ualberta.ca | Describers, Emotions |
+| [Neesha Desai](http://github.com/akajb84) | neesha [at] ualberta.ca | Describers, Emotions |
 | AmirAli Sharifi  | - | Companion Behaviours / Reinforcement Learning - extending Richard's work |
 
 #Screen Shots
