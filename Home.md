@@ -60,7 +60,7 @@ See the sidebar for documentation on architecture and various subsystems.
 
 ##3ds max models
 Some research was done using the Unity game engine, with custom models created. Those models can be found 
-<a href="http://scriptease.tenjin.ca" target="_blank">here</a>. 
+[here](http://scriptease.tenjin.ca). 
 
 ## Acknowledgements
 ScriptEase has been a lot of work over a lot of time. See [Authors and History|AuthorsAndHistory] for a full listing of contributors. 
