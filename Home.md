@@ -8,7 +8,7 @@ ScriptEase II is a program that allows video game designers to add events to the
 ##Installation
 
 ###Automated Installation
-The latest ScriptEase II JAR file is located at: http://webdocs.cs.ualberta.ca/~script/scriptease-ii-downloads/
+The latest ScriptEase II JAR file is located at: http://scriptease.tenjin.ca/
 
 1. Download the latest ScriptEase II Jar file and related translator
 1. Move that file to a preferred location. 
