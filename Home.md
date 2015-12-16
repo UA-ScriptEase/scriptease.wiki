@@ -63,4 +63,4 @@ Some research was done using the Unity game engine, with custom models created. 
 [here](http://scriptease.tenjin.ca). 
 
 ## Acknowledgements
-ScriptEase has been a lot of work over a lot of time. See [Authors and History|AuthorsAndHistory] for a full listing of contributors. 
+ScriptEase has been a lot of work over a lot of time. See [Authors and History](https://github.com/UA-ScriptEase/scriptease/wiki/Authors-and-History) for a full listing of contributors. 
