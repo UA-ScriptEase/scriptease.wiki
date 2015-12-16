@@ -38,7 +38,7 @@ name and describing what their relationship to the code is. Add yourself to the 
 |James Redford     | - | Started the ScriptEase project - Encounter Patterns|
 |Jeff Siegel       | - | Dialogue Patterns|
 |Curtis Onuczko    | - | Quest Patterns|
-|Maria Cutumisu    | - | Behaviour Patterns / Reinforcement Learning, Multi-Queue Interruptible/Resumable Behaviour Architecture|
+|Maria Cutumisu    |  cutumisu [at] ualberta.ca | Behaviour Patterns / Reinforcement Learning, Multi-Queue Interruptible/Resumable Behaviour Architecture|
 | [Richard Zhao](http://github.com/zhaorichard)      | contact [at] richardzhao.com / http://richardzhao.com | Behaviour Patterns / Reinforcement Learning - extending Maria's work, Behaviour Capture, Tiered Behaviour Architecture|
 |Yi Yang           | - | ScriptEase Compiler Optimization|
 | Marcus Trenton   | - | Quest Patterns - extending Curtis' work |
