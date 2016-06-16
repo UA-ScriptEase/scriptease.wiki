@@ -4,6 +4,9 @@
 
 If you plan on buying a Hack-E-Bot, we recommend you don't choose the DIY option as the wire crimping and soldering can be frustrating, even for adults. 
 
+#Disclaimer
+The Hack-E-Bot translator is still a work in progress. Unfortunately, there are still bugs in the code that we haven't yet fixed and they will remain for the forseeable future. We can't guarantee that everything will work as planned, but we hope that you still enjoy the work that we've done so far. Please see our issue tracker for more details. 
+
 #Downloading Arduino
 
 The first thing we’ll need in order to work the Hack-E-Bot is set up Arduino. The Hack-E-Bot uses an Adafruit board. The easiest installation I’ve found was to download the Arduino zip file from [this](https://learn.adafruit.com/adafruit-arduino-ide-setup/arduino-1-dot-6-x-ide) site, extract and add to the C:/ drive. The download link is near the bottom of the page and named “Arduino 1.6.4 with Adafruit boards for Windows”. I’ve found that the automatic installer does not always install the correct boards and is easier to do this manually. 
