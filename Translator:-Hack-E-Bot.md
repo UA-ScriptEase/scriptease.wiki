@@ -21,7 +21,7 @@ You will need to install the USBTinyISP driver so that you can connect the Adafr
 
 ###Step by Step Setup
    1. Rename Adafruit 1.6.x folder to Arduino and copy/paste the folder into your `C:/` drive
-   2. Start Arduino; this automatically creates a Arduino folder in your Documents for your sketches and libraries. (ex: `C:/Users/NAME/Documents/Arduino`)
+   2. Start Arduino; this automatically creates an Arduino folder in your Documents for your sketches and libraries. (ex: `C:/Users/NAME/Documents/Arduino`)
    3. Download the StandardCplusplus Arduino library either from [our repository](https://github.com/UA-ScriptEase/scriptease/blob/master/StandardCplusplusMaster) or from the original author [Maniacbug](https://github.com/maniacbug/StandardCplusplus). 
    4. Extract the StandardCplusplus folder into your `C:/Users/.../Arduino/libraries` folder within your Documents.
    5. Download the [ScriptEase.zip](https://github.com/UA-ScriptEase/scriptease/blob/master/ScriptEase.zip) and extract.
