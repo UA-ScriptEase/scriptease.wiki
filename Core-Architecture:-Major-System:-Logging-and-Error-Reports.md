@@ -6,7 +6,7 @@ When an uncaught exception is hit, the MemoryHandler flushes its logs to the Net
 
 The logging system uses the built in Java Logging system. Please refer to that for any questions regarding Loggers, Handlers, and Filtering.
 
-#Custom Handlers
+# Custom Handlers
 In order to implement the desired behaviour we have created some custom ScriptEase Handlers.
 
 | Class | Description |
