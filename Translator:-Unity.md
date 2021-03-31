@@ -19,7 +19,7 @@ http://docs.unity3d.com/Manual/ClassIDReference.html
 1. Go to Edit -> Project Settings -> Editor
 2. In the Inspector window, find the Version Control dropdown. Select Metafiles as its value. This will enable "External Version Control support".
 3. The .unity files should now be in YAML format.
-4. If your assets were saved in the old format, you may need to set Asset Serialization mode to Force Text in the same editor window as the previous setting. (I had to do this. -kschenk)
+4. If your assets were saved in the old format, you may need to set Asset Serialization mode to Force Text in the same editor window as the previous setting. (I had to do this. -aschenk)
 
 An example of unity YAML file format can be found here: http://unity3d.com/support/documentation/Manual/YAMLSceneExample.html.
 
