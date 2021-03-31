@@ -1,4 +1,4 @@
-#Summary
+# Summary
  * Code Generation generates game code based on the specified Translator and the constructed Story.
  * It is multi threaded, so you cannot use anything static in any of the classes.
  * Here are some of the biggest subsystems and a brief explanation of their purpose in Code Generation:
@@ -16,7 +16,7 @@ Language Dictionary: defines the language specific format of the code which shou
 1. **Compile and Save** Upon completion of Fragment resolution, If the `CodeGeneration` had any errors, the compilation step is skipped and the user is informed. 
 The module is then saved with the optional compile step.
 
-#Fragments and Context Resolution
+# Fragments and Context Resolution
 
 Fragments and Contexts are the key components of code resolution, they specify which value is desired and where to place it in the code. Fragments are the little bits of data or processing that ScriptEase needs to do, while Contexts are descriptions of where that data comes from. 
 
@@ -97,13 +97,13 @@ public class KnowItContext extends StoryComponentContext {
 
 For example, if Language Dictionary says to insert the type of a `DoIt`'s parameter, we create a `SimpleFragment` with the `dataLabel = type` in a `KnowItContext`. From the `SimpleFragment` we would ask for the type, which knows to ask the `KnowItContext` for the `KnowIt`'s `Binding`'s type.
 
-#Extension & "Unimplemented"
+# Extension & "Unimplemented"
 Any request for a value which is undefined in the given Context returns an `"Unimplemented"` string letting the Language Dictionary author know what they requested is unsupported. However given the structure of the Code Generation system, it should be easy to add new implementations and supported features.
 
-#Adding support for new data accesses
+# Adding support for new data accesses
 When you want to add support for a value in a given XyzContext where XyzContext is a subclass of `Context`, all you must do is override the request method in XyzContext. As long as the Language Dictionary scopes into the proper Context and you request the `dataLabel`, it should resolve to the desired value.
 
-#Adding additional Contexts
+# Adding additional Contexts
 In the case where you want to support additional Contexts, a few things must happen: 
 
 1. Create a subClass of Context, which overrides the desired request methods.
@@ -111,5 +111,5 @@ In the case where you want to support additional Contexts, a few things must hap
 3. ~~[DEPRECATED]Create a unique Scope (Context) keyword in the apiDictionary.dtd && languageDictionary.dtd and match it to a if/else block in ScopeContext. This will allow for the changing (scoping) of context from the dictionaries.~~
 4. Make sure to scope into this new context in your Dictionary Authoring before requesting the desired dataLabel.
 
-#Name Generation
+# Name Generation
 Code Generation generates names through the `CodeGenerationNamifier`. The Namifier legalizes the chracters of `displayName` of `StoryComponent`s and appends integers to the end until they are unique and do not collide with any reserved words in the Language Dictionary. It then stores these in maps so we can reuse the same name when referring to the same component. Extensions can be done to separate unique name generation between functions and variables, as they often can share the same name (which removes unnecessary unification and adds code beautification).
