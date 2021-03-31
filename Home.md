@@ -1,13 +1,13 @@
-#Introduction
+# Introduction
 ScriptEase 2 wiki. In it you will find guides and documentation, most of them for developers. 
 
 ScriptEase II is a program that allows video game designers to add events to their games without directly knowing how to code software. Instead of a programming language, ScriptEase gives the user a graphical user interface to add functionality to their game worlds. ScriptEase II can work with any supported game through the use of specific translators.
 
-#Getting Started
+# Getting Started
 
-##Installation
+## Installation
 
-###Automated Installation
+### Automated Installation
 The latest ScriptEase II JAR file is located at: http://scriptease.tenjin.ca/
 
 1. Download the latest ScriptEase II Jar file and related translator
@@ -47,18 +47,18 @@ Bug reports should be created as [GitHub Issues](https://github.com/UA-ScriptEas
 
 The legacy tracking system can be found here: https://www.pivotaltracker.com/n/projects/245293
 
-#For Developers
+# For Developers
 See the sidebar for documentation on architecture and various subsystems. 
 
-##Contributing
+## Contributing
 1. Create a fork
 2. Make your modifications on your fork
 3. Re-merge any updates from this master project
 3. Create a pull request
 
-#Other Resources
+# Other Resources
 
-##3ds max models
+## 3ds max models
 Some research was done using the Unity game engine, with custom models created. Those models can be found 
 [here](http://scriptease.tenjin.ca). 
 
