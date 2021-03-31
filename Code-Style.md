@@ -1,19 +1,19 @@
-> Let it hereby be forthwith decreed that from henceforth onward, Code Style shall be regarded as a window into the soul of the programmer. '
+> Let it hereby be forthwith decreed that from henceforth onward, Code Style shall be regarded as a window into the soul of the programmer.
 > 
-> -- Abraham Lincoln
+> -- Abraham Lincoln, probably
 
-#Model-View-Controller
+## Model-View-Controller
 Model represents all of the elements we are handling that get saved and loaded, like ScriptIts, StoryComponents, DescribeIts, etc. Our model resides in the "model" package. Never, ever, put a model object directly in the GUI. There are classes for displaying data, and classes for storing data, but they must never be the same thing. 
 
 In ScriptEase 1 this happened all the time - one class responsible for storing the properties of an Atom and being the object that was displayed the tree view. Beyond the obvious problem of one class having two distinct responsibilities, it created enormous headaches whenever the view deviated from the model. Just don't do it. The GUI and Model packages are separate for a reason.
 
-##View
+### View
 Our view is in the `gui` package. It contains the visual representations of the model. If the class displays or alters Swing, it most likely belongs in here.
 
-##Controller
+### Controller
 The Controller classes in the `controller` package are an interface between the View and the Model. Our controllers include such classes as exception handlers, events, observers, and formatting. We also have a `translator` package that works like another Controller. Code generation and translator operations go in here.
 
-##Other
+### Other
 We also have a `util` package. This contains basic utilities like `String` operations or the `BiHashMap` that we use in lots of different places.
 
  * Before you copy and paste some code, determine if it should be its own method.
