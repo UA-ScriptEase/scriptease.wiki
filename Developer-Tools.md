@@ -91,7 +91,7 @@ I attempted to fix the methods where comparisons fail, but it still occurred. It
 
 So, in the meantime, ScriptEase will only be expected to work on Java 1.6. Maybe Java 1.7.* will provide a fix, or Java 1.8. We will have to try as they come out.
 
-If you happen to fix it, edit the ticket and let me know so I can give you a medal. -kschenk
+If you happen to fix it, edit the ticket and let me know so I can give you a medal. -aschenk
 
 
 #Ant
@@ -116,4 +116,4 @@ The flag at the end lets us debug the translator with Eclipse. We need to reinst
 ##ANT with Java 1.7
 I have not been able to figure out how to get Java 1.7 to work with ANT. We can compile fine in Eclipse, but ant will fail because the CS servers only have up to Java 1.6. So for now, just use Java 1.6u35 to program ScriptEase 2. Once the CS Department moves to 1.7 we can use it.
 
-There aren't any critical features we need in 1.7, and it actually introduces a bug (the dreaded TimSort. See Java Debugging). -kschenk
+There aren't any critical features we need in 1.7, and it actually introduces a bug (the dreaded TimSort. See Java Debugging). -aschenk
